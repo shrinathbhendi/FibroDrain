@@ -1,0 +1,29 @@
+.IndustriesServed-module__PeCU-a__breadcrumbSection{display:none}
+.IndustriesServed-module__PeCU-a__industriesPage{color:#334155;background-color:#f8fafc;font-family:Raleway,sans-serif;padding-bottom:20px}
+.IndustriesServed-module__PeCU-a__industriesHero{text-align:center;color:#ffffff;background:url(/icons/industrie_we_serve.webp) 50%/cover no-repeat;flex-direction:column;justify-content:center;align-items:center;min-height:300px;height:auto;padding:110px 20px 72px;display:flex;position:relative;overflow:hidden}
+.IndustriesServed-module__PeCU-a__industriesHero:before{content:"";z-index:1;background:linear-gradient(135deg,rgba(15,23,42,.88) 0%,rgba(15,23,42,.74) 55%,rgba(245,130,32,.46) 100%);width:100%;height:100%;position:absolute;top:0;left:0}
+.IndustriesServed-module__PeCU-a__industriesHero h1{color:#ffffff;-webkit-text-fill-color:#ffffff;background:none;z-index:2;margin:0 0 12px;font-size:clamp(2rem,3.6vw,3rem);font-weight:800;line-height:1.2;position:relative;text-shadow:0 4px 18px rgba(0,0,0,.35)}
+.IndustriesServed-module__PeCU-a__industriesHero p{color:#e2e8f0;z-index:2;max-width:700px;margin:0 auto;font-size:1.08rem;line-height:1.7;position:relative}
+.IndustriesServed-module__PeCU-a__industriesHero .fibro-product-hero-breadcrumb{position:absolute;left:28px;bottom:14px;z-index:3;display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,rgba(15,23,42,.92),rgba(30,41,59,.88));border:1.5px solid rgba(245,130,32,.55);box-shadow:0 8px 20px rgba(15,23,42,.28);border-radius:999px;padding:5px 16px;font-size:13.5px;font-weight:500;color:#ffffff;backdrop-filter:blur(6px)}
+.IndustriesServed-module__PeCU-a__industriesHero .fibro-product-hero-breadcrumb a{color:#ffffff!important;text-decoration:none;font-weight:600}
+.IndustriesServed-module__PeCU-a__industriesHero .fibro-product-hero-breadcrumb a:hover{color:#ffae52!important}
+.IndustriesServed-module__PeCU-a__industriesHero .fibro-product-hero-breadcrumb-sep{color:rgba(255,255,255,.65)!important}
+.IndustriesServed-module__PeCU-a__industriesHero .fibro-product-hero-breadcrumb-curr{color:#ff9c42!important;font-weight:700}
+.IndustriesServed-module__PeCU-a__industriesContainer{max-width:1220px;margin:54px auto;padding:0 24px}
+.IndustriesServed-module__PeCU-a__sectionBox{margin-bottom:64px}
+.IndustriesServed-module__PeCU-a__sectionBox h2,.IndustriesServed-module__PeCU-a__sectionBox h3{color:#0f172a;-webkit-text-fill-color:#0f172a;background:none;text-align:center;margin:0 0 34px;font-size:2rem;font-weight:800;position:relative}
+.IndustriesServed-module__PeCU-a__sectionBox h2:after,.IndustriesServed-module__PeCU-a__sectionBox h3:after{content:"";background:linear-gradient(90deg,#f58220,#ffae42);border-radius:999px;width:68px;height:4px;margin:12px auto 0;display:block}
+.IndustriesServed-module__PeCU-a__gridList{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:26px;display:grid}
+.IndustriesServed-module__PeCU-a__card{text-align:center;background:#ffffff;border:1px solid #e2e8f0;border-bottom:3px solid #f58220;border-radius:16px;padding:0 0 20px;transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;position:relative;overflow:hidden;box-shadow:0 10px 26px rgba(15,23,42,.06)}
+.IndustriesServed-module__PeCU-a__card:hover{border-color:#f58220;transform:translateY(-6px);box-shadow:0 18px 38px rgba(245,130,32,.18)}
+.IndustriesServed-module__PeCU-a__imageWrapper{border:none;border-radius:0;width:100%;height:185px;margin:0;overflow:hidden;box-shadow:none}
+.IndustriesServed-module__PeCU-a__iconImg{object-fit:cover;width:100%;height:100%;transition:transform .4s ease;display:block}
+.IndustriesServed-module__PeCU-a__card:hover .IndustriesServed-module__PeCU-a__iconImg{transform:scale(1.06)}
+.IndustriesServed-module__PeCU-a__card p{color:#0f172a;letter-spacing:.2px;font-size:1.05rem;font-weight:700;line-height:1.45;margin:16px 16px 0}
+@media (max-width:768px){
+  .IndustriesServed-module__PeCU-a__industriesHero{padding:90px 16px 60px;min-height:240px}
+  .IndustriesServed-module__PeCU-a__industriesHero .fibro-product-hero-breadcrumb{left:14px;bottom:12px;padding:4px 12px;font-size:12px}
+  .IndustriesServed-module__PeCU-a__industriesContainer{margin:36px auto;padding:0 16px}
+  .IndustriesServed-module__PeCU-a__sectionBox h2,.IndustriesServed-module__PeCU-a__sectionBox h3{font-size:1.65rem}
+  .IndustriesServed-module__PeCU-a__gridList{gap:18px}
+}

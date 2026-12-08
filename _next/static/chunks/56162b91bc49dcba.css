@@ -1,0 +1,29 @@
+.ExportMarket-module__VrB4YW__exportPage{background:#f8fafc;font-family:Raleway,sans-serif;color:#334155}
+.ExportMarket-module__VrB4YW__exportPage .breadcrumb-module__cojpUW__breadcrumbWrapper{display:none}
+.ExportMarket-module__VrB4YW__hero{text-align:center;color:#ffffff;background:url(/images/Export_market.webp) 50%/cover no-repeat;flex-direction:column;justify-content:center;align-items:center;min-height:290px;height:auto;margin-top:74px;padding:64px 20px 72px;display:flex;position:relative;overflow:hidden;box-shadow:0 8px 28px rgba(15,23,42,.12)}
+.ExportMarket-module__VrB4YW__overlay{background:linear-gradient(135deg,rgba(15,23,42,.88) 0%,rgba(15,23,42,.72) 55%,rgba(245,130,32,.44) 100%);position:absolute;top:0;bottom:0;left:0;right:0;z-index:1}
+.ExportMarket-module__VrB4YW__heroContent{z-index:2;max-width:760px;position:relative}
+.ExportMarket-module__VrB4YW__heroContent h1{color:#ffffff;margin:0 0 12px;font-size:clamp(2rem,3.6vw,3rem);font-weight:800;text-shadow:0 4px 18px rgba(0,0,0,.35)}
+.ExportMarket-module__VrB4YW__heroContent p{color:#e2e8f0;font-size:1.06rem;line-height:1.65;margin:0 auto}
+.ExportMarket-module__VrB4YW__hero .fibro-product-hero-breadcrumb{position:absolute;left:28px;bottom:14px;z-index:3;display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,rgba(15,23,42,.92),rgba(30,41,59,.88));border:1.5px solid rgba(245,130,32,.55);box-shadow:0 8px 20px rgba(15,23,42,.28);border-radius:999px;padding:5px 16px;font-size:13.5px;font-weight:500;color:#ffffff;backdrop-filter:blur(6px)}
+.ExportMarket-module__VrB4YW__hero .fibro-product-hero-breadcrumb a{color:#ffffff!important;text-decoration:none;font-weight:600}
+.ExportMarket-module__VrB4YW__hero .fibro-product-hero-breadcrumb a:hover{color:#ffae52!important}
+.ExportMarket-module__VrB4YW__hero .fibro-product-hero-breadcrumb-sep{color:rgba(255,255,255,.65)!important}
+.ExportMarket-module__VrB4YW__hero .fibro-product-hero-breadcrumb-curr{color:#ff9c42!important;font-weight:700}
+.ExportMarket-module__VrB4YW__tabsSection{padding:52px 20px 68px}
+.ExportMarket-module__VrB4YW__container{max-width:1200px;margin:auto}
+.ExportMarket-module__VrB4YW__mainHeading{text-align:center;color:#0f172a;margin:0 0 32px;font-size:2rem;font-weight:800;position:relative}
+.ExportMarket-module__VrB4YW__mainHeading:after{content:"";background:linear-gradient(90deg,#f58220,#ff9c42);border-radius:999px;width:68px;height:4px;margin:10px auto 0;display:block}
+.ExportMarket-module__VrB4YW__tabs{flex-wrap:wrap;justify-content:center;gap:12px;margin-bottom:36px;display:flex}
+.ExportMarket-module__VrB4YW__tabButton{color:#334155;cursor:pointer;background:#ffffff;border:1px solid #cbd5e1;border-radius:999px;padding:10px 24px;font-size:.95rem;font-weight:600;transition:all .25s ease;box-shadow:0 3px 10px rgba(15,23,42,.04)}
+.ExportMarket-module__VrB4YW__tabButton:hover,.ExportMarket-module__VrB4YW__activeTab{color:#ffffff;background:linear-gradient(135deg,#f58220,#d96408);border-color:transparent;box-shadow:0 8px 20px rgba(245,130,32,.3)}
+.ExportMarket-module__VrB4YW__countriesGrid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;display:grid}
+.ExportMarket-module__VrB4YW__countryItem{text-align:center;color:#0f172a;background:#ffffff;border:1px solid #e2e8f0;border-left:4px solid #f58220;border-radius:12px;padding:15px 18px;font-size:1rem;font-weight:600;transition:transform .22s ease,box-shadow .22s ease,background-color .22s ease,color .22s ease;box-shadow:0 6px 18px rgba(15,23,42,.05)}
+.ExportMarket-module__VrB4YW__countryItem:hover{color:#ffffff;background:#f58220;border-color:#f58220;transform:translateY(-3px);box-shadow:0 12px 26px rgba(245,130,32,.28)}
+@media (max-width:768px){
+  .ExportMarket-module__VrB4YW__hero{min-height:240px;padding:54px 16px 60px}
+  .ExportMarket-module__VrB4YW__heroContent h1{font-size:2rem}
+  .ExportMarket-module__VrB4YW__hero .fibro-product-hero-breadcrumb{left:14px;bottom:12px;padding:4px 12px;font-size:12px}
+  .ExportMarket-module__VrB4YW__mainHeading{font-size:1.7rem}
+  .ExportMarket-module__VrB4YW__tabsSection{padding:36px 16px 48px}
+}

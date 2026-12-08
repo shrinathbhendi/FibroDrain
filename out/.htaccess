@@ -1,0 +1,56 @@
+RewriteEngine On
+
+# ==========================
+# PREVENT STALE CACHING (FOR IMMEDIATE LIVE UPDATES)
+# ==========================
+<IfModule mod_headers.c>
+    # Never cache HTML or TXT files so live updates appear instantly
+    <FilesMatch "\.(html|htm|txt|xml|json)$">
+        Header set Cache-Control "no-cache, no-store, must-revalidate, max-age=0"
+        Header set Pragma "no-cache"
+        Header set Expires "0"
+    </FilesMatch>
+
+    # Force immediate revalidation of JS & CSS files
+    <FilesMatch "\.(js|css)$">
+        Header set Cache-Control "no-cache, must-revalidate, max-age=0"
+        Header set Pragma "no-cache"
+        Header set Expires "0"
+    </FilesMatch>
+</IfModule>
+
+# ==========================
+# DISABLE LITESPEED CACHE FOR INSTANT UPDATES
+# ==========================
+<IfModule LiteSpeed>
+    CacheLookup off
+</IfModule>
+
+# ==========================
+# FORCE HTTPS + REMOVE WWW
+# ==========================
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\.fibrodrain\.in$ [NC]
+RewriteRule ^(.*)$ https://fibrodrain.in/$1 [R=301,L]
+
+# ==========================
+# REWRITE CLEAN URLS & CUSTOMER REVIEWS
+# ==========================
+RewriteRule ^customer-reviews/?$ /customer-reviews.html [L]
+RewriteRule ^customer-reviews\.html$ - [L]
+
+# Clean URL handling: serve .html if file exists without extension
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^([^\.]+)$ $1.html [NC,L]
+
+# ==========================
+# ALLOW EXISTING FILES/FOLDERS
+# ==========================
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# ==========================
+# REDIRECT INVALID URLS TO HOME
+# ==========================
+RewriteRule ^.*$ https://fibrodrain.in/ [R=301,L]

@@ -1,0 +1,13 @@
+{
+  "name": "fibrodrain",
+  "version": "1.0.0",
+  "description": "Static build of Fibrodrain",
+  "scripts": {
+    "dev": "serve .",
+    "start": "serve .",
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "serve": "^14.2.1"
+  }
+}

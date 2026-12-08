@@ -1,0 +1,32 @@
+.Comparative-module__a9mrhq__breadcrumbSection{display:none}
+.Comparative-module__a9mrhq__comparativePage{color:#334155;background-color:#f8fafc;font-family:Raleway,sans-serif;overflow-x:hidden}
+.Comparative-module__a9mrhq__comparativeHero{text-align:center;color:#ffffff;background:url(/icons/comparative_hero.gif) 50%/cover no-repeat;flex-direction:column;justify-content:center;align-items:center;min-height:290px;padding:105px 20px 72px;display:flex;position:relative;overflow:hidden;box-shadow:0 8px 28px rgba(15,23,42,.12)}
+.Comparative-module__a9mrhq__comparativeHero:before{content:"";z-index:0;background:linear-gradient(135deg,rgba(15,23,42,.88) 0%,rgba(15,23,42,.74) 55%,rgba(245,130,32,.44) 100%);width:100%;height:100%;position:absolute;top:0;left:0}
+.Comparative-module__a9mrhq__comparativeHero h1,.Comparative-module__a9mrhq__comparativeHero p{z-index:1;position:relative}
+.Comparative-module__a9mrhq__comparativeHero h1{color:#ffffff;margin:0 0 12px;font-size:clamp(2rem,3.6vw,3rem);font-weight:800;text-shadow:0 4px 18px rgba(0,0,0,.35)}
+.Comparative-module__a9mrhq__comparativeHero p{color:#e2e8f0;max-width:700px;margin:0 auto;font-size:1.08rem;line-height:1.7}
+.Comparative-module__a9mrhq__comparativeHero .fibro-product-hero-breadcrumb{position:absolute;left:28px;bottom:14px;z-index:3;display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,rgba(15,23,42,.92),rgba(30,41,59,.88));border:1.5px solid rgba(245,130,32,.55);box-shadow:0 8px 20px rgba(15,23,42,.28);border-radius:999px;padding:5px 16px;font-size:13.5px;font-weight:500;color:#ffffff;backdrop-filter:blur(6px)}
+.Comparative-module__a9mrhq__comparativeHero .fibro-product-hero-breadcrumb a{color:#ffffff!important;text-decoration:none;font-weight:600}
+.Comparative-module__a9mrhq__comparativeHero .fibro-product-hero-breadcrumb a:hover{color:#ffae52!important}
+.Comparative-module__a9mrhq__comparativeHero .fibro-product-hero-breadcrumb-sep{color:rgba(255,255,255,.65)!important}
+.Comparative-module__a9mrhq__comparativeHero .fibro-product-hero-breadcrumb-curr{color:#ff9c42!important;font-weight:700}
+.Comparative-module__a9mrhq__comparisonImages{grid-template-columns:repeat(2,1fr);gap:32px;max-width:1200px;margin:48px auto 0;padding:0 24px 64px;display:grid;align-items:stretch}
+.Comparative-module__a9mrhq__imageCard{cursor:pointer;background:#ffffff;border:1px solid #e2e8f0;border-top:4px solid #f58220;border-radius:20px;width:100%;height:auto;padding:18px;box-sizing:border-box;transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;position:relative;overflow:hidden;box-shadow:0 14px 36px rgba(15,23,42,.08);display:flex;align-items:center;justify-content:center}
+.Comparative-module__a9mrhq__imageCard:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(245,130,32,.18);border-color:#f58220}
+.Comparative-module__a9mrhq__imageCard img,.Comparative-module__a9mrhq__cardImage{position:static;object-fit:contain;width:100%;height:auto;border-radius:12px;transition:transform .35s ease;display:block;top:auto;left:auto}
+.Comparative-module__a9mrhq__imageCard:hover img{transform:scale(1.02)}
+.Comparative-module__a9mrhq__modalOverlay{z-index:2000;background:rgba(0,0,0,.85);justify-content:center;align-items:center;width:100%;height:100%;padding:20px;display:flex;position:fixed;top:0;left:0}
+.Comparative-module__a9mrhq__modalContent{background:#fff;border-radius:14px;width:90%;max-width:1000px;max-height:90vh;animation:.4s Comparative-module__a9mrhq__fadeIn;position:relative;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.3)}
+.Comparative-module__a9mrhq__modalContent img{object-fit:contain;width:100%;height:auto;max-height:90vh;display:block}
+.Comparative-module__a9mrhq__closeBtn{color:#fff;cursor:pointer;z-index:10;background:#f58220;border:none;border-radius:8px;padding:5px 12px;font-size:1.8rem;transition:background .3s;position:absolute;top:10px;right:15px}
+.Comparative-module__a9mrhq__closeBtn:hover{background:#ff9f40}
+@keyframes Comparative-module__a9mrhq__fadeIn{0%{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
+@media (max-width:992px){.Comparative-module__a9mrhq__comparisonImages{grid-template-columns:1fr;gap:24px}}
+@media (max-width:768px){
+  .Comparative-module__a9mrhq__comparativeHero{padding:90px 16px 60px;min-height:240px}
+  .Comparative-module__a9mrhq__comparativeHero h1{font-size:2rem}
+  .Comparative-module__a9mrhq__comparativeHero p{font-size:1rem}
+  .Comparative-module__a9mrhq__comparativeHero .fibro-product-hero-breadcrumb{left:14px;bottom:12px;padding:4px 12px;font-size:12px}
+  .Comparative-module__a9mrhq__comparisonImages{margin-top:32px;padding:0 16px 48px}
+  .Comparative-module__a9mrhq__closeBtn{padding:4px 10px;font-size:1.5rem}
+}
