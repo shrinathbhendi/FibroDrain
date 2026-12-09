@@ -476,6 +476,14 @@ body {
   align-items: center !important;
   gap: 16px !important;
 }
+.fibro-top-marquee-track {
+  display: flex !important;
+  align-items: center !important;
+  gap: 16px !important;
+}
+.fibro-top-marquee-dup {
+  display: none !important;
+}
 .fibro-top-contact-link {
   display: inline-flex !important;
   align-items: center !important;
@@ -524,11 +532,42 @@ body {
 @media (max-width: 1360px) {
   #fibroTopBar, .fibro-top-bar { padding: 0 22px !important; }
 }
+@keyframes fibroTopMarquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
 @media (max-width: 768px) {
   body { padding-top: 34px !important; }
   .navbar-module__aA2Bwq__navbar { top: 34px !important; }
-  #fibroTopBar, .fibro-top-bar { height: 34px !important; padding: 0 14px !important; font-size: 12px !important; }
-  .fibro-top-secondary { display: none !important; }
+  #fibroTopBar, .fibro-top-bar { height: 34px !important; padding: 0 10px !important; font-size: 12px !important; gap: 8px !important; }
+  .fibro-top-bar-left {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    overflow: hidden !important;
+    gap: 0 !important;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 8px, #000 calc(100% - 12px), transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 8px, #000 calc(100% - 12px), transparent 100%);
+  }
+  .fibro-top-marquee-track {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 14px !important;
+    width: max-content !important;
+    animation: fibroTopMarquee 16s linear infinite !important;
+    will-change: transform;
+  }
+  .fibro-top-marquee-track:hover,
+  .fibro-top-marquee-track:active {
+    animation-play-state: paused !important;
+  }
+  .fibro-top-marquee-dup {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 14px !important;
+  }
+  .fibro-top-secondary { display: inline-flex !important; }
+  .fibro-top-divider.fibro-top-secondary { display: inline-block !important; }
+  .fibro-top-bar-right { flex-shrink: 0 !important; gap: 7px !important; }
   .fibro-top-social-link { width: 22px !important; height: 22px !important; }
 }
 /* Footer Location Map */
@@ -1173,19 +1212,37 @@ function checkAndInjectFloatingIcons() {
         topBar.setAttribute('aria-label', 'Top Contact and Social Bar');
         topBar.innerHTML = `
           <div class="fibro-top-bar-left">
-            <a href="tel:+919637819378" class="fibro-top-contact-link" aria-label="Call +91 96378 19378">
-              <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              <span>+91 96378 19378</span>
-            </a>
-            <span class="fibro-top-divider fibro-top-secondary"></span>
-            <a href="tel:+919697378378" class="fibro-top-contact-link fibro-top-secondary" aria-label="Call +91 96973 78378">
-              <span>+91 96973 78378</span>
-            </a>
-            <span class="fibro-top-divider fibro-top-secondary"></span>
-            <a href="mailto:fibrodrain@gmail.com" class="fibro-top-contact-link fibro-top-secondary" aria-label="Email fibrodrain@gmail.com">
-              <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-              <span>fibrodrain@gmail.com</span>
-            </a>
+            <div class="fibro-top-marquee-track">
+              <a href="tel:+919637819378" class="fibro-top-contact-link" aria-label="Call +91 96378 19378">
+                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span>+91 96378 19378</span>
+              </a>
+              <span class="fibro-top-divider fibro-top-secondary"></span>
+              <a href="tel:+919697378378" class="fibro-top-contact-link fibro-top-secondary" aria-label="Call +91 96973 78378">
+                <span>+91 96973 78378</span>
+              </a>
+              <span class="fibro-top-divider fibro-top-secondary"></span>
+              <a href="mailto:fibrodrain@gmail.com" class="fibro-top-contact-link fibro-top-secondary" aria-label="Email fibrodrain@gmail.com">
+                <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>fibrodrain@gmail.com</span>
+              </a>
+              <span class="fibro-top-marquee-dup" aria-hidden="true">
+                <span class="fibro-top-divider"></span>
+                <a href="tel:+919637819378" class="fibro-top-contact-link" tabindex="-1">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <span>+91 96378 19378</span>
+                </a>
+                <span class="fibro-top-divider"></span>
+                <a href="tel:+919697378378" class="fibro-top-contact-link" tabindex="-1">
+                  <span>+91 96973 78378</span>
+                </a>
+                <span class="fibro-top-divider"></span>
+                <a href="mailto:fibrodrain@gmail.com" class="fibro-top-contact-link" tabindex="-1">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  <span>fibrodrain@gmail.com</span>
+                </a>
+              </span>
+            </div>
           </div>
           <div class="fibro-top-bar-right">
             <a href="https://www.instagram.com/fibrodrain" target="_blank" rel="noopener noreferrer" class="fibro-top-social-link" aria-label="Instagram" title="Instagram">
@@ -1889,6 +1946,90 @@ function checkAndRedesignProductPages() {
     }
 }
 
+function checkAndEnhanceEnquireButtons() {
+    if (!document.getElementById('fibro-prod-dual-actions-style')) {
+        const style = document.createElement('style');
+        style.id = 'fibro-prod-dual-actions-style';
+        style.textContent = `
+.fibro-prod-enquire-row {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 12px !important;
+  margin-top: 24px !important;
+  width: 100% !important;
+}
+.fibro-prod-action-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  flex: 1 1 160px !important;
+  padding: 13px 24px !important;
+  border-radius: 999px !important;
+  font-family: 'Raleway', system-ui, -apple-system, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+  border: none !important;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease !important;
+  box-sizing: border-box !important;
+  white-space: nowrap !important;
+}
+.fibro-prod-quote-btn {
+  background: linear-gradient(135deg, #ff9436 0%, #f58220 55%, #d96408 100%) !important;
+  color: #ffffff !important;
+  box-shadow: 0 8px 22px rgba(245, 130, 32, 0.32) !important;
+}
+.fibro-prod-quote-btn:hover {
+  color: #ffffff !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 12px 26px rgba(245, 130, 32, 0.45) !important;
+}
+.fibro-prod-wa-btn {
+  background: #25D366 !important;
+  color: #ffffff !important;
+  box-shadow: 0 8px 22px rgba(37, 211, 102, 0.3) !important;
+}
+.fibro-prod-wa-btn:hover {
+  background: #1ebe5b !important;
+  color: #ffffff !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 12px 26px rgba(37, 211, 102, 0.42) !important;
+}
+@media (max-width: 480px) {
+  .fibro-prod-action-btn {
+    flex: 1 1 130px !important;
+    padding: 12px 16px !important;
+    font-size: 14px !important;
+  }
+}`;
+        document.head.appendChild(style);
+    }
+
+    const wrappers = document.querySelectorAll('[class*="enquireWrapper"]');
+    wrappers.forEach((wrapper) => {
+        if (wrapper.dataset.fibroDualActions === '1') return;
+        wrapper.dataset.fibroDualActions = '1';
+        wrapper.classList.add('fibro-prod-enquire-row');
+
+        const productTitle = (document.querySelector('h1')?.textContent || 'FibroDrain product').trim();
+        const waText = encodeURIComponent(`Hi FibroDrain, I would like to get a quote for ${productTitle}.`);
+        const waHref = `https://wa.me/919637819378?text=${waText}`;
+
+        wrapper.innerHTML = `
+          <a href="/get-quote/" class="fibro-prod-action-btn fibro-prod-quote-btn">Get Quote</a>
+          <a href="${waHref}" target="_blank" rel="noopener noreferrer" class="fibro-prod-action-btn fibro-prod-wa-btn" aria-label="Chat on WhatsApp">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.84.5 3.57 1.37 5.06L2 22l5.08-1.33A9.96 9.96 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2zm5.8 14.12c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3 0-1.43.75-2.13 1.01-2.42.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.1.98 2.02 1.28 2.31 1.43.29.14.46.12.63-.07.17-.2.72-.84.91-1.13.2-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"></path>
+            </svg>
+            <span>WhatsApp</span>
+          </a>
+        `;
+    });
+}
+
 function runAllInjections() {
     checkAndInjectLocations();
     checkAndInjectCustomerReviews();
@@ -1899,6 +2040,7 @@ function runAllInjections() {
     checkAndEnsureLoadTestingHero();
     checkAndRedesignFgShowcase();
     checkAndRedesignProductPages();
+    checkAndEnhanceEnquireButtons();
     handleContactFormHashScroll();
 }
 

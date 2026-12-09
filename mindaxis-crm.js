@@ -393,12 +393,12 @@
           <form id="maxis-whatsapp-form">
             <div class="maxis-field">
               <label for="maxis-name">Your Full Name *</label>
-              <input type="text" id="maxis-name" name="name" placeholder="e.g. Rajesh Sharma" required autocomplete="name" />
+              <input type="text" id="maxis-name" name="name" placeholder="e.g. Rajesh Sharma" required autocomplete="name" pattern="[A-Za-z\s.'-]+" title="Please enter letters only (no numbers)." />
             </div>
 
             <div class="maxis-field">
               <label for="maxis-phone">Mobile / WhatsApp Number *</label>
-              <input type="tel" id="maxis-phone" name="phone" placeholder="e.g. 9876543210" required autocomplete="tel" pattern="[0-9+() -]{7,20}" title="Please enter a valid phone number" />
+              <input type="tel" id="maxis-phone" name="phone" inputmode="numeric" placeholder="e.g. 9876543210" required autocomplete="tel" pattern="[0-9]{7,15}" title="Please enter numbers only" />
             </div>
 
             <div class="maxis-field">
@@ -818,6 +818,41 @@
     }
   }
 
+  function setupFormFieldSanitization() {
+    const isNameField = (el) =>
+      el && el.tagName === 'INPUT' && el.name === 'name' &&
+      el.closest('#get-quote-form, #maxis-whatsapp-form, .GetQuote-module__Ld4esW__contactForm');
+    const isPhoneField = (el) =>
+      el && el.tagName === 'INPUT' && el.name === 'phone' &&
+      el.closest('#get-quote-form, #maxis-whatsapp-form, .GetQuote-module__Ld4esW__contactForm');
+
+    const nativeValueSetter = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value')?.set;
+
+    document.addEventListener('beforeinput', (e) => {
+      if (!e.data) return;
+      if (isNameField(e.target) && /[^a-zA-Z\s.'-]/.test(e.data)) {
+        e.preventDefault();
+      } else if (isPhoneField(e.target) && /\D/.test(e.data)) {
+        e.preventDefault();
+      }
+    }, true);
+
+    document.addEventListener('input', (e) => {
+      const el = e.target;
+      let cleaned = null;
+      if (isNameField(el)) {
+        cleaned = el.value.replace(/[^a-zA-Z\s.'-]/g, '');
+      } else if (isPhoneField(el)) {
+        cleaned = el.value.replace(/\D/g, '');
+        if (el.maxLength > 0) cleaned = cleaned.slice(0, el.maxLength);
+      }
+      if (cleaned !== null && el.value !== cleaned) {
+        if (nativeValueSetter) nativeValueSetter.call(el, cleaned);
+        else el.value = cleaned;
+      }
+    }, true);
+  }
+
   function setupQuoteFormIntegration() {
     // Intercept submit event in capture phase to completely replace default submission
     document.addEventListener('submit', handleQuoteFormSubmit, true);
@@ -829,6 +864,7 @@
   function init() {
     ensureModalInDom();
     setupGlobalInteractionListeners();
+    setupFormFieldSanitization();
     setupQuoteFormIntegration();
   }
 

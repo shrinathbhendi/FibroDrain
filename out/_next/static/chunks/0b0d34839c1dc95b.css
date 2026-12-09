@@ -136,3 +136,217 @@
   .fibro-prod-nav-prev{left:6px}
   .fibro-prod-nav-next{right:6px}
 }
+
+/*FIBRO_MOBILE_RESPONSIVE*/
+@media (max-width:768px){
+  html,body{overflow-x:hidden!important}
+  .heroSection-module__l1Z8QG__hero.fibro-custom-hero,
+  .fibro-custom-hero{
+    height:auto!important;
+    min-height:auto!important;
+    max-height:none!important;
+    margin-top:80px!important;
+    padding:28px 18px 28px!important;
+    align-items:flex-start!important;
+  }
+  .fibro-hero-inner{
+    grid-template-columns:1fr!important;
+    gap:20px!important;
+    text-align:left!important;
+  }
+  .fibro-hero-copy{
+    align-items:flex-start!important;
+    text-align:left!important;
+    width:100%!important;
+  }
+  .fibro-hero-kicker{
+    font-size:11px!important;
+    padding:6px 12px!important;
+    margin-bottom:12px!important;
+  }
+  .fibro-hero-title{
+    font-size:clamp(1.65rem,7vw,2.2rem)!important;
+    text-align:left!important;
+    margin-bottom:10px!important;
+  }
+  .fibro-hero-sub{
+    font-size:.95rem!important;
+    line-height:1.58!important;
+    max-width:100%!important;
+    text-align:left!important;
+    margin-bottom:16px!important;
+  }
+  .fibro-hero-specs{
+    justify-content:flex-start!important;
+    gap:8px!important;
+    margin-bottom:18px!important;
+  }
+  .fibro-hero-spec{
+    font-size:11.5px!important;
+    padding:5px 10px!important;
+  }
+  .fibro-hero-actions{
+    justify-content:flex-start!important;
+    gap:10px!important;
+    margin-bottom:18px!important;
+    width:100%!important;
+  }
+  .fibro-hero-primary-btn,
+  .fibro-hero-secondary-btn{
+    padding:11px 22px!important;
+    font-size:14px!important;
+  }
+  .fibro-hero-dots{
+    justify-content:flex-start!important;
+  }
+  .fibro-hero-stage{
+    height:270px!important;
+    width:100%!important;
+  }
+  .fibro-hero-glow{
+    width:240px!important;
+    height:240px!important;
+  }
+  .fibro-hero-pedestal{
+    width:82%!important;
+    max-width:320px!important;
+    height:58px!important;
+    bottom:4px!important;
+  }
+  .fibro-hero-slide{
+    padding-bottom:22px!important;
+  }
+  .fibro-hero-img{
+    max-width:88%!important;
+    max-height:230px!important;
+  }
+  .fibro-hero-duo-wrap{
+    max-width:100%!important;
+  }
+  .fibro-hero-duo-item{
+    width:52%!important;
+  }
+  .fibro-hero-duo-right{
+    margin-left:-18px!important;
+  }
+  .fibro-hero-duo-img{
+    max-height:195px!important;
+  }
+
+  .aboutSection-module__oI96Dq__aboutSection{
+    text-align:left!important;
+    align-items:flex-start!important;
+    padding:40px 18px!important;
+    gap:28px!important;
+  }
+  .aboutSection-module__oI96Dq__aboutLeft,
+  .aboutSection-module__oI96Dq__aboutRight{
+    min-width:0!important;
+    width:100%!important;
+    max-width:100%!important;
+  }
+  .aboutSection-module__oI96Dq__aboutTitle,
+  .aboutSection-module__oI96Dq__aboutText,
+  .aboutSection-module__oI96Dq__aboutHighlight{
+    text-align:left!important;
+    justify-content:flex-start!important;
+  }
+  .aboutSection-module__oI96Dq__aboutBtnLink{
+    width:auto!important;
+    display:inline-block!important;
+  }
+  .aboutSection-module__oI96Dq__aboutBtn{
+    width:auto!important;
+    padding:12px 26px!important;
+  }
+
+  .productSlider-module__QOP5eW__productSection{
+    padding:40px 16px 48px!important;
+    overflow:hidden!important;
+  }
+  .productSlider-module__QOP5eW__heading{
+    text-align:left!important;
+    font-size:1.75rem!important;
+  }
+  .productSlider-module__QOP5eW__heading:after{
+    margin:10px 0 0!important;
+  }
+  .productSlider-module__QOP5eW__subHeading{
+    text-align:left!important;
+    font-size:.95rem!important;
+    margin:12px 0 24px!important;
+  }
+  .productSlider-module__QOP5eW__productName{
+    justify-content:flex-start!important;
+    text-align:left!important;
+    padding:14px 16px 6px!important;
+  }
+  .productSlider-module__QOP5eW__mobileViewMore{
+    margin:8px 16px 18px!important;
+    align-self:flex-start!important;
+  }
+
+  .CTASection-module__YSErkW__ctaSection{
+    text-align:left!important;
+    justify-content:flex-start!important;
+    height:auto!important;
+    min-height:260px!important;
+    padding:44px 18px!important;
+  }
+  .CTASection-module__YSErkW__ctaContent{
+    padding:0!important;
+    max-width:100%!important;
+    text-align:left!important;
+  }
+  .CTASection-module__YSErkW__ctaContent h5{
+    font-size:1.65rem!important;
+    line-height:1.3!important;
+    text-align:left!important;
+  }
+  .CTASection-module__YSErkW__ctaContent p{
+    font-size:.96rem!important;
+    line-height:1.55!important;
+    text-align:left!important;
+  }
+
+  .testimonial-module__OvHN3a__testimonialsFlow{
+    padding:40px 16px 48px!important;
+  }
+  .testimonial-module__OvHN3a__sectionTitle{
+    text-align:left!important;
+    font-size:1.75rem!important;
+    margin-bottom:20px!important;
+  }
+  .testimonial-module__OvHN3a__sectionTitle:after{
+    margin:10px 0 0!important;
+  }
+  .testimonial-module__OvHN3a__tflowStage{
+    height:330px!important;
+  }
+  .testimonial-module__OvHN3a__tflowSlide{
+    width:min(320px,92%)!important;
+    min-height:250px!important;
+    padding:20px 18px!important;
+  }
+}
+
+@media (max-width:480px){
+  .heroSection-module__l1Z8QG__hero.fibro-custom-hero,
+  .fibro-custom-hero{
+    padding:24px 16px 24px!important;
+  }
+  .fibro-hero-stage{
+    height:230px!important;
+  }
+  .fibro-hero-img{
+    max-height:195px!important;
+  }
+  .fibro-hero-duo-img{
+    max-height:165px!important;
+  }
+  .fibro-hero-primary-btn,
+  .fibro-hero-secondary-btn{
+    padding:10px 18px!important;
+    font-size:13.5px!important;
+  }
+}
