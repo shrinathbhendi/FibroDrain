@@ -33,6 +33,7 @@ const excludeList = new Set([
   'out',
   'package.json',
   'package-lock.json',
+  'vercel.json',
   'build.js',
   'create_page.js',
   'design.js',
