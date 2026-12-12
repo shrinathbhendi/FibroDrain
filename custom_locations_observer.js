@@ -161,26 +161,35 @@ button.FloatingButtons-module__ERG-XG__button {
   transform: translateY(-3px) !important;
 }
 
-@media (max-width: 640px) {
+html, body {
+  overflow-x: hidden !important;
+  max-width: 100% !important;
+}
+
+@media (max-width: 768px) {
   #fibroFloatingDock,
   .fibro-floating-dock {
-    padding: 10px 6px !important;
-    border-top-left-radius: 24px !important;
-    border-bottom-left-radius: 24px !important;
-    gap: 8px !important;
+    top: auto !important;
+    bottom: 72px !important;
+    transform: none !important;
+    padding: 8px 5px !important;
+    border-top-left-radius: 20px !important;
+    border-bottom-left-radius: 20px !important;
+    gap: 6px !important;
   }
+  #fibroFloatingDock .fibro-floating-btn,
   .fibro-floating-btn {
-    width: 38px !important;
-    height: 38px !important;
+    width: 34px !important;
+    height: 34px !important;
   }
   .fibro-floating-tooltip {
     display: none !important;
   }
   .fibro-scroll-top-btn {
-    bottom: 20px !important;
-    right: 20px !important;
-    width: 40px !important;
-    height: 40px !important;
+    bottom: 18px !important;
+    right: 14px !important;
+    width: 38px !important;
+    height: 38px !important;
   }
 }
 
